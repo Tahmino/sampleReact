@@ -1,0 +1,913 @@
+html, body {
+  scroll-behavior: smooth;
+}
+
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+
+}
+
+
+
+
+@font-face {
+  font-family: "Betatron";
+  src: url("/src/fonts/Betatron-Regular.woff2") format("woff2"),
+       url("/src/fonts/Betatron-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+
+}
+
+@font-face {
+  font-family: "SundayMasthead";
+  src: url("/src/fonts/SundayMasthead-Regular.woff2") format("woff2"),
+       url("/src/fonts/SundayMasthead-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+
+}
+
+@font-face {
+  font-family: "Goldman";
+  src: url("/src/fonts/Goldman/Goldman-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+a{
+  background-color: transparent;
+  color: inherit;
+  text-decoration: none;
+}
+
+
+.goldman-regular {
+  font-family: "Goldman", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.goldman-bold {
+  font-family: "Goldman", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+#section0Overlay{
+  height: 100vh;
+  width: 100%;
+  background-color: blue;
+  z-index: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  clip-path: circle(80px at var(--x, 50%) var(--y, 50%));
+    transition: clip-path 100ms;
+    pointer-events: all;
+
+}
+
+#paragraph01Overlay{
+  color: black;
+   position: absolute;
+  top: 20%;
+  left: 10%;
+}
+
+#paragraph02Overlay{
+  color: black;
+   position: absolute;
+  bottom: 40%;
+  right: 15%;
+}
+
+#paragraph03Overlay{
+  color: black;
+    position: absolute;
+  bottom: 40%;
+  left: 15%;
+}
+#paragraph04Overlay{
+  color: black;
+    position: absolute;
+  bottom: 20%;
+  left: 20%;
+}
+
+#cornerElement1Overlay{
+  background-color: transparent;
+  border-left: black 10px solid;
+  border-bottom: black 10px solid;
+  height: 20%;
+  width: 20%;
+  position: absolute;
+  bottom: 8%;
+  left: 8%;
+
+}
+#cornerElement2Overlay{
+  background-color: transparent;
+  border-right: black 10px solid;
+  border-top: black 10px solid;
+  height: 20%;
+  width: 20%;
+  position: absolute;
+  top: 13.8%;
+  right: 8%;
+}
+#cornerElementE1Overlay{
+  background-color: transparent;
+  border-bottom: black 10px solid;
+  height: 20%;
+  width: 40%;
+  position: absolute;
+  bottom: 8%;
+  right:10%;
+}
+
+
+
+
+
+#section0{
+  height: 100vh;
+  width: 100%;
+  background-color: black;
+  z-index: -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+
+}
+
+#box0{
+  width: 20vw;
+  height: 20vh;
+  background-color: transparent;
+  margin: 1%;
+  
+}
+
+
+.paragraph0{
+  color: white;
+  font-family: "Goldman", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 9em;
+  margin: 1%;
+}
+
+
+
+#cornerElement1{
+  background-color: transparent;
+  border-left: white 10px solid;
+  border-bottom: white 10px solid;
+  height: 20%;
+  width: 20%;
+  position: absolute;
+  bottom: 8%;
+  left: 8%;
+
+}
+
+#cornerElement2{
+  background-color: transparent;
+  border-right: white 10px solid;
+  border-top: white 10px solid;
+  height: 20%;
+  width: 20%;
+  position: absolute;
+  top: 13.8%;
+  right: 8%;
+}
+
+
+
+#cornerElementE1{
+  background-color: transparent;
+  border-bottom: white 10px solid;
+  height: 20%;
+  width: 40%;
+  position: absolute;
+  bottom: 8%;
+  right:10%;
+}
+
+#paragraph01{
+  position: absolute;
+  top: 20%;
+  left: 10%;
+}
+#paragraph02{
+  position: absolute;
+  bottom: 40%;
+  right: 15%;
+}
+#paragraph03{
+  position: absolute;
+  bottom: 40%;
+  left: 15%;
+}
+
+#paragraph04{
+  position: absolute;
+  bottom: 20%;
+  left: 20%;
+}
+
+#canvasWrapper{
+  position: fixed;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  z-index: 0;
+  background-color: white;
+  
+  
+}
+
+
+
+
+
+/*Navbar*/
+
+#Navbar{
+  position: fixed;
+  top: 0;
+  height: 100vh;
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  z-index: 0;
+  right: 0;
+  z-index: 11;
+  margin-right: 3%;
+}
+#MenuBox{
+  width: 53%;
+  height: 7%;
+  background-color: #2600ff;
+  margin: 15%;
+  margin-bottom: 10%;
+  padding: 0.7rem 1.8rem;  
+  border-radius: 9999px;    
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  color: white;
+  font-size: 130% ;
+  font-family: "Goldman", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  z-index: 4;
+  transition: all 0.15s ease-in-out;
+  
+}
+
+
+  
+  
+
+
+.MenuBlockWrapper{
+  
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  height: 100%;
+  margin-left: 10px;
+  transition: all 0.15s ease-in-out;
+  
+
+ 
+}
+
+.MenuBlock{
+  height: 7px;
+  width: 7px;
+  background-color: white;
+  margin: 2px;
+  transition: all 0.15s ease-in-out;
+  border-radius: 999px;
+}
+
+#MenuOut{
+  height: 33%;
+  width: 90%;
+  border-radius: 10%;
+  background-color: #2600ff;  
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: start;
+  padding-left: 10%;
+    padding-right: 10%;
+    
+  
+}
+
+h3{
+  font-family: "Goldman", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 2em;
+  color: white;
+  margin: 5%;
+  text-align: center;
+ 
+}
+
+h3:hover{
+  color: black;
+  cursor: pointer;
+}
+
+
+#MenuBox:hover{
+  background-color: #6c76ff;
+  color: black;
+}
+
+#MenuBox:hover .MenuBlock{
+  background-color: black;
+  
+}
+
+
+
+
+/*Hero Section*/
+
+
+#HeroSection{
+  height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  position: relative;
+   pointer-events: none;
+}
+
+
+#HeroOverlay{
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  z-index: 1;
+  display: flex;
+  flex-direction: row;
+}
+
+#HeroOverlayLeft{
+  height: 100%;
+  width: fit-content;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+
+#HeroOverlayRight{
+  height: 100%;
+  width: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+  align-items: end;
+ 
+}
+
+.HeroHeader{
+  height: 90%;
+  width: 50%;
+  background-color: transparent;
+  font-size: 12em;
+  writing-mode: vertical-lr;    
+  text-orientation: sideways;
+  font-family: "Betatron", sans-serif;
+  letter-spacing: 0.1em;
+   pointer-events: all;
+}
+
+.HeroHeader:hover{
+  color: #2600ff;
+}
+
+.ParagraphWrapper {
+  width: 90%;
+  height: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  padding: 2%;
+  box-sizing: border-box;
+  z-index: 1;
+  margin: 1%;
+  flex-direction: column;
+  pointer-events: none;
+} 
+
+#HeroParagraph1, #HeroParagraph2 {
+  font-family: "Goldman", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+  font-size: 5em;
+  color: black;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  pointer-events: none;
+}
+
+#HeroParagraph2 {
+  position: absolute;
+  top: 70%;
+  color: black;
+  left: 30%;
+  
+  
+}
+#HeroParagraph1 {
+  position: absolute;
+  top: 60%;
+  color: black;
+}
+/*GallerySection*/
+
+#GallerySection{
+  height: 500vh;
+  width: 100%;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  overflow: visible;
+  
+  
+
+
+}
+
+.GalleryEx {
+  height: 50%;
+  width: 20%;
+  background-color: #2600ff;
+  border-radius: 10%;
+  z-index: 5;
+  margin: 1%;
+  flex-shrink: 0;
+}
+
+.GalleryOverlay {
+  height: 100vh;
+  width: 100%;
+  background-color: transparent;
+  position: sticky;
+  top: 0;
+  z-index: 0;
+  
+
+}
+
+#GalleryOverlay1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.GalleryExExtend {
+  position: fixed;
+  top: 5%;
+  width: 95vw;
+  height: 90vh;
+  border-radius: 8%;
+  z-index: 5;
+  opacity: 0;
+   pointer-events: none; 
+   display: flex;
+   flex-direction: row;
+   justify-content: start;
+   align-items: start;
+   overflow: hidden;
+   background-color: transparent;
+}
+
+
+
+
+#GalleryExExtend13 {
+  background-color: black;
+}
+#GalleryEx13{
+  background-color: black;
+}
+
+.GalleryImg {
+  width: 100%;
+  height: 100%;
+  border-radius: 8%;
+  object-fit: cover;
+  position: absolute;
+  transform: scale(1.05);
+}
+
+
+
+
+/*X-shape*/
+.GalleryExExtendCloseButton {
+  position: relative;
+  width: 7%;
+  height: 7%;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  margin: 3%;
+   pointer-events: all; 
+   z-index: 2;
+}
+
+.GalleryExExtendCloseButton::before,
+.GalleryExExtendCloseButton::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 70%;
+  height: 2px;
+  background: #333;
+  transform-origin: center;
+}
+
+.GalleryExExtendCloseButton::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.GalleryExExtendCloseButton::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.GalleryExExtendCloseButton:hover::before,
+.GalleryExExtendCloseButton:hover::after {
+  background: #000;
+}
+/*x-shape Ende*/
+
+/*Pricing Section*/
+
+#PricingContainer{
+  height: fit-content;
+  width: 100%;
+  background-color: black;
+  margin : 0;
+  padding: 0;
+  box-sizing: border-box;
+   font-family: "Goldman", sans-serif;
+   color: white;
+   z-index: 2;
+   display: flex;
+   flex-direction: column;
+   justify-content: start;
+   align-items: center;
+}
+
+:root {
+  --card-1: #b2b2b2;      /* Beispielwerte */
+  --card-2: #2600ff;
+  --card-3: #2f2f2f;
+  --bg: black;
+  --fg: #fff;
+}
+
+
+.card-front img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+h1{
+  font-size: 4rem;
+  font-weight: 500;
+  line-height: 1;
+
+}
+
+p{
+  font-size: 2rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+
+
+.PricingSection{
+  position: relative;
+  width: 100%;
+ min-height: 100vh;
+  padding: 2rem;
+  background-color: var(--bg);
+  color: var(--fg);
+  z-index: 2;
+  overflow: visible;
+  overflow-x: hidden;
+
+}
+
+#intro , #outro{
+  text-align: center;
+  align-content: center;
+  z-index: 1;
+  background-color: var(--bg);
+  width: 100%;
+  height: auto;
+
+}
+
+#intro h1, #outro h1{
+  width: 30%;
+  margin: 0 auto;
+  background-color: black;
+}
+
+#sticky{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+}
+
+#stickyExtension{
+  height: 100vh;
+  width: 100%;
+  z-index: -1;
+  background-color: transparent;
+
+}
+
+.sticky-header{
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.sticky-header h1{
+  position: relative;
+  text-align: center;
+  will-change: transform, opacity;
+  transform: translateY(40px);
+  opacity: 0;
+}
+
+.card-container{
+  position: relative;
+  width: 75%;
+  display: flex;
+  perspective: 1000px;
+  transform: translateY(40px);
+  will-change: width;
+}
+
+.card{
+  position: relative;
+  flex: 1;
+  aspect-ratio: 5/7;
+  transform-style: preserve-3d;
+  transform-origin: top;
+}
+
+#card-1 {
+  border-radius: 20px 0 0 20px;
+}
+
+#card-3 {
+  border-radius: 0 20px 20px 0;
+}
+
+.card-front, .card-back{
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+.card-back{
+ display: flex;
+  flex-direction: column;
+ justify-content: center;
+  align-items: center;
+  text-align: center;
+  transform: rotateY(180deg);
+  padding: 2rem;
+}
+
+.card-back span{
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  opacity: 0.4;
+}
+
+#card-1 .card-back {
+  background-color: var(--card-1);
+  color: white;
+}
+
+#card-2 .card-back {
+  background-color: var(--card-2);
+}
+#card-3 .card-back {
+  background-color: var(--card-3);
+}
+
+@media (max-width:1000px){
+  h1{
+    font-size: 3rem;
+  }
+  #intro h1, .outro h1{
+    width: 100%;
+  }
+
+  #sticky {
+    height: max-100vh;
+    padding: 4rem 2rem;
+    flex-direction: column;
+  }
+
+
+  .sticky-header{
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+    margin-bottom: 4rem;
+  }
+
+  .sticky-header h1{
+    opacity: 1;
+  }
+
+  .card-container{
+    width: 100%;
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .card{
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    border-radius: 20px !important;
+  }
+
+  #card-1, #card-2, #card-3, .card-back{
+    transform: none;
+  }
+}
+
+
+
+/*PhilosophySection*/
+
+#PhilosophySection{
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+   margin: 0;
+  padding: 0;
+   font-family: "Goldman", sans-serif;
+   background-color: black;
+   color: white;
+   z-index: 9;
+   
+}
+
+#splitWrapper {
+  height: fit-content;
+  width: 70%;
+  background-color: black;
+}
+
+.split{
+  font-size: 3em;
+  color: white;
+}
+
+/* Philosophy Glitch Farben */
+.philo-char.pending {
+  color: #808080;   /* grau für noch "glitchende" Zeichen */
+}
+
+.philo-char.done {
+  color: #ffffff;   /* weiß für fertig "gelockte" Zeichen */
+}
+
+/*End Section*/
+
+#endWrapper{
+  height: 200vh;
+  width: 100%;
+  overflow: visible;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+}
+
+#endSection{
+  height: 100vh;
+  width: 100%;
+  background-color: transparent;
+  position: sticky;
+  top: 0;
+   pointer-events: none;
+}
+
+.endSectionOverlapp{
+  height: 100%;
+  width: 100%;
+  background-color: black;
+}
+
+#endSectionExtension {
+   height: 100vh;
+  width: 100%;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.running-line-wrapper {
+   margin: auto;
+   width: 100%;
+   overflow: hidden;
+}
+.running-line {
+  font-size: 10vw;
+   font-family: sans-serif;
+   font-weight: 700;
+   text-transform: uppercase;
+   color: black;
+   white-space: nowrap;
+  
+}
+
+.endSpan{
+  height: fit-content;
+  width: 66.666vw;      /* 2/3 der viewport width */
+  
+}
+
+.running-line {
+   animation: run 5s linear infinite;
+}
+@keyframes run {
+   from {
+      transform: translateX(0%);
+   }
+   /* Magic is here. This is the width of the elem with text after rendering the page */
+   to {
+      transform: translateX(-1683.35px);
+   }
+}
+
+
+
